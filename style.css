@@ -1,0 +1,135 @@
+.main{
+    border: 5px;
+    width: 750px;
+    border-color: black;
+    border-style: solid;
+    height: 500px;
+}
+.head{
+    width: 180px;
+    height: 150px;
+    background-color: rgb(202, 43, 226);
+    border-radius: 110px 110px 0 0 ;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.eye{
+    width: 20px;
+    height: 20px;
+    background-color: white;
+    border-radius: 100% 100% 100% 100%;
+}
+.body-main{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.hand-l{
+    width: 20px;
+    height: 130px;
+    background-color: rgb(202, 43, 226);
+    border-radius: 10px ;
+}
+.body{
+    width: 180px;
+    height: 200px;
+    background-color: rgb(202, 43, 226);
+    border-radius: 0 0 30% 30% ;
+}
+.hand-r{
+    width: 20px;
+    height: 130px;
+    background-color: rgb(202, 43, 226);
+    border-radius: 10px ;
+}
+.leg-main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    position: relative;
+    bottom: 20px;
+}
+.leg-l{
+    width: 20px;
+    height: 100px;
+    background-color: rgb(202, 43, 226);
+    border-radius:0 0 10px 10px ;
+}
+.leg-r{
+    width: 20px;
+    height: 100px;
+    background-color: rgb(202, 43, 226);
+    border-radius:0 0 10px 10px ;
+}
+
+
+
+.main:hover .head {
+    animation: headkey 1s infinite;
+    transform-origin: top;
+}
+@keyframes headkey {
+    0%   { width: 200px; }
+    50%  { width: 250px; }
+    100% { width: 200px; }
+}
+
+.main:hover .eye{
+    animation: eye 1s infinite;
+}
+@keyframes eye{
+    0%   { transform: translate(0px); }
+    50%  { transform: translate(-30px); }
+    100% { transform: translate(0px); }
+}
+
+.main:hover .hand-l {
+    animation: handl 1s infinite;
+    transform-origin: top;
+}
+@keyframes handl {
+    0%   { transform: rotate(0deg); }
+    50%  { transform: rotate(90deg); }
+    100% { transform: rotate(0deg); }
+}
+
+.main:hover .body {
+    animation: bodykey 1s infinite;
+}
+@keyframes bodykey{
+    0%   { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.main:hover .hand-r {
+    animation: handr 1s infinite;
+    transform-origin: top;
+}
+@keyframes handr {
+    0%   { transform: rotate(0deg); }
+    50%  { transform: rotate(-90deg); }
+    100% { transform: rotate(0deg); }
+}
+
+.main:hover .leg-l {
+    animation: legl 1s infinite;
+    transform-origin: top;
+}
+@keyframes legl {
+    0%   { transform: rotate(0deg); }
+    50%  { transform: rotate(20deg); }
+    100% { transform: rotate(0deg); }
+}
+
+.main:hover .leg-r {
+    animation: legr 1s infinite;
+    transform-origin: top;
+}
+@keyframes legr {
+    0%   { transform: rotate(0deg); }
+    50%  { transform: rotate(-20deg); }
+    100% { transform: rotate(0deg); }
+}
+
